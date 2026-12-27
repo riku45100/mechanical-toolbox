@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795950541926,
+      "tag": "0000_mer_shared_storage",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795950767491,
+      "tag": "0001_mer_storage_validation",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795950894763,
+      "tag": "0002_mer_private_sync_notifications",
+      "breakpoints": true
+    }
+  ]
+}
