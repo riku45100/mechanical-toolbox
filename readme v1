@@ -1,0 +1,4 @@
+This the switching map for the excel sheet that will create a map of the electric flow and switches and show what happening, it will also create a log of the tag in and tag out who requested it and who authorizes it.
+Some of the payout will still nedd to be fixed and run better.
+the backend of this will require, azure with a database.
+We can use: Azure Database for PostgreSQL

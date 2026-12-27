@@ -1,0 +1,22 @@
+# Roadmap
+- [x] Add MOP switching procedure runner with interlock-checked, logged steps
+- [x] Add simulated busbar/load capacity estimates and local custom scenarios/snapshot bookmarks; verified save/reload, edited restore, event logging, LOTO blocking, export and desktop/mobile layouts
+- [x] Add pop-ups for new interlock warnings with acknowledgement, diagram navigation and affected-breaker highlighting; 97 tests pass and the live CAMLOCK conflict flow is verified
+- [x] Add ATS, UPS and CRAC supply tracing with highlighted upstream paths and unverified simulated indications; 62 targeted tests pass and selection, switching, clearing and keyboard controls verified at 887px, desktop and mobile
+- [x] Remove the visitor sign-in button without changing shared-record protection; verified absent at all three screen sizes
+- [x] Restart button/switch audit: checked all available controls on desktop/mobile, tested all 128 switch action bindings, fixed print-view and isolation-date issues; signed-in Cloud verification remains blocked below
+- [x] Restructure the SLD into four connected power-flow tiers with live feeder lines and explicit A/B load indications
+- [x] Reconcile the uploaded MER workbook and supplied circuit assignments without overwriting saved switch states or permits
+- [x] Verify tiered schematic, preserved controls and CSV export on desktop and mobile
+- [ ] Verify external PNL, AHU and PDU01/02 energisation — waiting on controlled source-breaker assignments; shown as unverified
+- [x] MER switchgear SLD with switches, LOTO modal, schedule, presets, CSV, print
+- [x] Timestamped switching event log with CSV export
+- [x] White hover + keyboard focus states on every button and switch control
+- [x] White inset pressed feedback and dimmed dashed disabled styling on every button and switch control
+- [x] Disabled buttons and switches block activation and expose their accessibility state
+- [x] Shared Cloud persistence for switchgear states, LOTO permits and logs; retain CSV exports
+- [x] Sign-in and private user profiles for shared storage
+- [x] Verify transactional shared saves, conflict protection, permissions and CSV exports without creating temporary users
+- [ ] Authorize CE1 accounts — waiting on approved email addresses
+- [ ] Verify signed-in synchronization and profile updates in the UI — waiting on an authorized account signing in
+- [ ] AEP / CP / Reviewer / Observer roles — waiting on permission definitions from the user; outside current storage scope
